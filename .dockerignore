@@ -1,0 +1,8 @@
+.git
+**/node_modules
+**/.vite
+**/__pycache__
+**/*.pyc
+frontend/dist
+backend/app/shop.db
+frontend/check.mjs
